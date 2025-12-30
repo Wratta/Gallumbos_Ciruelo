@@ -1,0 +1,158 @@
+:root {
+
+    --color-bg: #327de2;
+    --color-primary: #0066cc;
+    --color-secondary: #ff9800;
+    --color-text: #cdd5df;
+    --radius: 8px;
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+    --shadow-soft: 0 2px 6px rgb(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg); 
+}
+header {
+    background-color: #fff; 
+    color: #000; 
+    text-align: center; 
+    padding: 1rem 0;
+}
+h1 {
+    margin: 0;
+}
+h3 {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    color: var(--color-text);
+}
+.main-nav {
+    background: white;
+    padding: var(--space-s) var(--space-m);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav ul li {
+    display: inline-block;
+    margin-right: var(--space-m);
+
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.main-nav a:hover {
+    color: var(--color-secondary);
+}
+.def {
+    padding: 0 20px;
+    color: var(--color-text);
+}
+.productos, .Coleccion {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; 
+    padding: 20px; 
+}
+
+
+.card {
+    padding: 5px;
+    background-color: white; 
+    border-radius: 10px; 
+    box-shadow: var(--shadow-soft); 
+    overflow: hidden;
+    text-align: center; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    flex: 1 1 calc(15.66% - 20px); 
+    max-width: calc(15.66% - 20px);
+    min-width: 200px; 
+}
+
+.card img {
+    border-radius: 100%;
+    width: 100%; 
+    height: auto;
+}
+
+.destacado {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #fff;
+    display: flex; 
+    align-items: center; 
+    gap: 20px;
+}
+.destacado img {
+        width: 25%; 
+}
+.Contacto {
+    background-color: var(--color-secondary);
+    margin:0;
+    padding:0 0 0 20px;
+    display: flex; 
+    align-items: center; 
+    gap: 50px;
+}
+.contact_form{	
+	width: 460px; 
+    height: auto;
+    margin: 80px auto;
+	border-radius: 10px;  
+	padding-top: 30px;
+	padding-bottom: 20px;  
+    background-color: #fbfbfb; 
+    padding-left: 30px; 
+} 
+.btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-enviar {
+    background: #1a0edb;
+    color: #FFFFFF;
+    transition: all 1s ease;
+}
+
+.btn-borrar {
+  background-color: red;
+  color: #FFFFFF;
+}
+.btn-enviar:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.btn-borrar:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+footer {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
